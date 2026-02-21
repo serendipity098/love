@@ -1,0 +1,226 @@
+/* pages/index/index.wxss - 首页：我们的时光机 */
+.page {
+  min-height: 100vh;
+  padding: 24rpx 24rpx 160rpx;
+  background: var(--color-bg);
+}
+
+/* 恋爱纪念日卡片 */
+.anniversary-card {
+  background: linear-gradient(135deg, #FFF5F5 0%, #FDF8F3 50%, #F5EDE4 100%);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+  margin-bottom: 32rpx;
+  overflow: hidden;
+}
+
+.anniversary-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 36rpx 32rpx;
+}
+
+.anniversary-text .label {
+  display: block;
+  font-size: 28rpx;
+  color: var(--color-text-light);
+  margin-bottom: 8rpx;
+}
+
+.anniversary-text .days {
+  font-size: 56rpx;
+  font-weight: 600;
+  color: var(--color-pink);
+  letter-spacing: 2rpx;
+}
+
+.anniversary-illus {
+  width: 120rpx;
+  height: 120rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(232, 180, 184, 0.25);
+  border-radius: 50%;
+}
+
+.icon-heart {
+  font-size: 56rpx;
+  color: var(--color-pink);
+}
+
+/* 共同动态 · 时光轴 标题 */
+.section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24rpx;
+  padding: 0 8rpx;
+}
+
+.section-title {
+  font-size: 32rpx;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.section-tag {
+  font-size: 24rpx;
+  color: var(--color-text-light);
+}
+
+/* 时光轴 */
+.timeline-wrap {
+  position: relative;
+  padding-left: 0;
+}
+
+.timeline-line {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 4rpx;
+  margin-left: -2rpx;
+  background: repeating-linear-gradient(
+    to bottom,
+    var(--color-pink-light) 0,
+    var(--color-pink-light) 12rpx,
+    transparent 12rpx,
+    transparent 24rpx
+  );
+  border-radius: 2rpx;
+}
+
+.timeline-list {
+  position: relative;
+  z-index: 1;
+}
+
+.timeline-item {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 32rpx;
+  padding: 0 16rpx;
+}
+
+.timeline-item.left {
+  flex-direction: row;
+  justify-content: flex-start;
+  padding-right: 52%;
+}
+
+.timeline-item.right {
+  flex-direction: row-reverse;
+  justify-content: flex-start;
+  padding-left: 52%;
+}
+
+.timeline-dot {
+  position: absolute;
+  left: 50%;
+  top: 40rpx;
+  width: 20rpx;
+  height: 20rpx;
+  margin-left: -10rpx;
+  background: var(--color-pink);
+  border-radius: 50%;
+  border: 6rpx solid var(--color-bg);
+  box-sizing: border-box;
+  z-index: 2;
+}
+
+.timeline-item.left .timeline-dot {
+  left: calc(50% - 2rpx);
+}
+
+.timeline-item.right .timeline-dot {
+  left: calc(50% + 2rpx);
+}
+
+.dynamic-card {
+  flex: 1;
+  max-width: 280rpx;
+  padding: 20rpx;
+  border-radius: var(--radius-card);
+}
+
+.dynamic-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16rpx;
+}
+
+.avatars {
+  display: flex;
+}
+
+.avatars .avatar {
+  width: 48rpx;
+  height: 48rpx;
+  border-radius: 50%;
+  border: 2rpx solid var(--color-card);
+  margin-right: -12rpx;
+}
+.avatar-a { background: var(--color-pink-light); }
+.avatar-b { background: var(--color-wood); }
+
+.time-tag {
+  font-size: 22rpx;
+  color: var(--color-text-light);
+}
+
+.dynamic-photo {
+  width: 100%;
+  border-radius: 12rpx;
+  display: block;
+  margin-bottom: 12rpx;
+  background: var(--color-cream);
+  min-height: 160rpx;
+}
+
+.dynamic-desc {
+  font-size: 26rpx;
+  color: var(--color-text);
+  line-height: 1.5;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.timeline-empty {
+  padding: 80rpx 32rpx;
+  text-align: center;
+}
+
+.empty-tip {
+  font-size: 28rpx;
+  color: var(--color-text-light);
+}
+
+/* 悬浮 + 按钮 */
+.fab {
+  position: fixed;
+  right: 32rpx;
+  bottom: 180rpx;
+  width: 112rpx;
+  height: 112rpx;
+  border-radius: 50%;
+  background: var(--color-pink);
+  box-shadow: 0 12rpx 32rpx rgba(232, 180, 184, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+}
+
+.fab-icon {
+  font-size: 56rpx;
+  font-weight: 300;
+  color: #fff;
+  line-height: 1;
+}

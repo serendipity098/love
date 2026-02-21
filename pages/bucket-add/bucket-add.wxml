@@ -1,0 +1,12 @@
+<view class="page">
+  <view class="card form">
+    <input
+      class="input"
+      placeholder="想和对方一起做的一件事"
+      value="{{title}}"
+      bindinput="onInput"
+      focus="{{true}}"
+    />
+    <button class="btn" bindtap="onSubmit">添加</button>
+  </view>
+</view>

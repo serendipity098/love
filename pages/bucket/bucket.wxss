@@ -1,0 +1,137 @@
+/* pages/bucket/bucket.wxss - 工具箱：甜蜜约定 */
+.page {
+  min-height: 100vh;
+  padding: 24rpx 24rpx 120rpx;
+  background: var(--color-bg);
+}
+
+.block {
+  margin-bottom: 48rpx;
+}
+
+.block-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20rpx;
+  padding: 0 8rpx;
+}
+
+.block-title {
+  font-size: 32rpx;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.block-count {
+  font-size: 26rpx;
+  color: var(--color-pink);
+}
+
+.bucket-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16rpx;
+}
+
+.bucket-item {
+  display: flex;
+  align-items: center;
+  padding: 24rpx 24rpx;
+  transition: opacity 0.2s;
+}
+
+.bucket-item.done {
+  opacity: 0.7;
+}
+
+.bucket-item .bucket-check {
+  width: 44rpx;
+  height: 44rpx;
+  border-radius: 50%;
+  border: 2rpx solid var(--color-wood);
+  margin-right: 20rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28rpx;
+  color: var(--color-card);
+  flex-shrink: 0;
+}
+
+.bucket-item.done .bucket-check {
+  background: var(--color-pink);
+  border-color: var(--color-pink);
+  color: #fff;
+}
+
+.bucket-text {
+  flex: 1;
+  font-size: 30rpx;
+  color: var(--color-text);
+}
+
+.bucket-item.done .bucket-text {
+  text-decoration: line-through;
+  color: var(--color-text-light);
+}
+
+.empty-hint {
+  padding: 32rpx;
+  text-align: center;
+  font-size: 28rpx;
+  color: var(--color-text-light);
+  margin-bottom: 16rpx;
+}
+
+.btn-add {
+  width: 100%;
+  height: 80rpx;
+  line-height: 80rpx;
+  background: var(--color-card);
+  color: var(--color-pink);
+  font-size: 30rpx;
+  border-radius: var(--radius-card);
+  border: 2rpx dashed var(--color-pink-light);
+}
+
+.btn-add::after {
+  border: none;
+}
+
+/* 纪念日提醒 */
+.reminder-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16rpx;
+}
+
+.reminder-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 28rpx 24rpx;
+}
+
+.reminder-info {
+  display: flex;
+  flex-direction: column;
+  gap: 8rpx;
+}
+
+.reminder-name {
+  font-size: 30rpx;
+  font-weight: 500;
+  color: var(--color-text);
+}
+
+.reminder-date {
+  font-size: 24rpx;
+  color: var(--color-text-light);
+}
+
+.reminder-days {
+  font-size: 32rpx;
+  font-weight: 600;
+  color: var(--color-pink);
+}

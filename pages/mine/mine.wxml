@@ -1,0 +1,62 @@
+<!--pages/mine/mine.wxml - 我的：避风港-->
+<view class="page theme-{{themeSkin}}">
+  <!-- 背景墙区域（可扩展主题） -->
+  <view class="wall"></view>
+
+  <!-- 双人头像 + 状态 -->
+  <view class="profile card">
+    <view class="avatars-row">
+      <view class="avatar-wrap" bindtap="onSetMyStatus">
+        <view class="avatar-circle me">我</view>
+        <text class="status-label">{{myStatus}}</text>
+      </view>
+      <view class="heart-between">♥</view>
+      <view class="avatar-wrap" bindtap="onSetPartnerStatus">
+        <view class="avatar-circle partner">TA</view>
+        <text class="status-label">{{partnerStatus}}</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- 设置恋爱纪念日 -->
+  <view class="block card">
+    <view class="block-title">恋爱纪念日</view>
+    <picker mode="date" value="{{anniversaryDate}}" bindchange="onAnniversaryChange">
+      <view class="row">
+        <text class="row-label">我们在一起的那天</text>
+        <text class="row-value">{{anniversaryDate || '点击设置'}}</text>
+      </view>
+    </picker>
+  </view>
+
+  <!-- 主题皮肤 -->
+  <view class="block card">
+    <view class="block-title">主题皮肤</view>
+    <view class="skin-list">
+      <view
+        class="skin-item {{themeSkin === 'cream' ? 'active' : ''}}"
+        data-skin="cream"
+        bindtap="onThemeChange"
+      >
+        <view class="skin-preview cream"></view>
+        <text>奶油系</text>
+      </view>
+      <view
+        class="skin-item {{themeSkin === 'pink' ? 'active' : ''}}"
+        data-skin="pink"
+        bindtap="onThemeChange"
+      >
+        <view class="skin-preview pink"></view>
+        <text>莫兰迪粉</text>
+      </view>
+      <view
+        class="skin-item {{themeSkin === 'wood' ? 'active' : ''}}"
+        data-skin="wood"
+        bindtap="onThemeChange"
+      >
+        <view class="skin-preview wood"></view>
+        <text>木质暖</text>
+      </view>
+    </view>
+  </view>
+</view>

@@ -1,0 +1,10 @@
+<view class="page">
+  <view class="card form">
+    <input class="input" placeholder="纪念日名称（如：生日、周年）" value="{{name}}" bindinput="onNameInput" />
+    <view class="label">日期</view>
+    <picker mode="date" value="{{date}}" bindchange="onDateChange">
+      <view class="picker">{{date || '选择日期'}}</view>
+    </picker>
+    <button class="btn" bindtap="onSubmit">保存</button>
+  </view>
+</view>

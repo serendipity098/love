@@ -1,0 +1,46 @@
+<!--pages/bucket/bucket.wxml - 工具箱：甜蜜约定-->
+<view class="page theme-{{themeSkin}}">
+  <!-- 愿望清单 -->
+  <view class="block">
+    <view class="block-header">
+      <text class="block-title">想和对方一起做的 100 件事</text>
+      <text class="block-count">已完成 {{doneCount}}/{{bucketList.length}}</text>
+    </view>
+    <view class="bucket-list" wx:if="{{bucketList.length > 0}}">
+      <view
+        class="bucket-item card {{item.done ? 'done' : ''}}"
+        wx:for="{{bucketList}}"
+        wx:key="id"
+        bindtap="onToggleBucket"
+        data-id="{{item.id}}"
+      >
+        <view class="bucket-check">{{item.done ? '✓' : ''}}</view>
+        <text class="bucket-text">{{item.title}}</text>
+      </view>
+    </view>
+    <view class="empty-hint card" wx:else>
+      <text>还没有愿望，点击下方添加第一件想一起做的事吧</text>
+    </view>
+    <button class="btn-add" bindtap="onAddBucket">+ 添加愿望</button>
+  </view>
+
+  <!-- 纪念日提醒 -->
+  <view class="block">
+    <view class="block-header">
+      <text class="block-title">纪念日提醒</text>
+    </view>
+    <view class="reminder-list" wx:if="{{reminderList.length > 0}}">
+      <view class="reminder-item card" wx:for="{{reminderList}}" wx:key="id">
+        <view class="reminder-info">
+          <text class="reminder-name">{{item.name}}</text>
+          <text class="reminder-date">{{item.date}}</text>
+        </view>
+        <text class="reminder-days">{{item.daysText}}</text>
+      </view>
+    </view>
+    <view class="empty-hint card" wx:else>
+      <text>暂无纪念日，可在「我的」中设置恋爱纪念日后自动生成百天/周年</text>
+    </view>
+    <button class="btn-add" bindtap="onAddReminder">+ 添加纪念日</button>
+  </view>
+</view>

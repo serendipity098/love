@@ -1,0 +1,53 @@
+<!--pages/index/index.wxml - 首页：我们的时光机-->
+<view class="page theme-{{themeSkin}}">
+  <!-- 恋爱纪念日卡片 -->
+  <view class="anniversary-card card">
+    <view class="anniversary-inner">
+      <view class="anniversary-text">
+        <text class="label">我们已相爱</text>
+        <text class="days">{{ loveDays }}天</text>
+      </view>
+      <view class="anniversary-illus">
+        <text class="icon-heart">♥</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- 共同动态 · 时光轴 -->
+  <view class="section-header">
+    <text class="section-title">共同动态</text>
+    <text class="section-tag">时光轴</text>
+  </view>
+
+  <view class="timeline-wrap">
+    <view class="timeline-line"></view>
+    <view class="timeline-list" wx:if="{{timelineList.length > 0}}">
+      <view
+        class="timeline-item {{index % 2 === 0 ? 'left' : 'right'}}"
+        wx:for="{{timelineList}}"
+        wx:key="id"
+      >
+        <view class="timeline-dot"></view>
+        <view class="dynamic-card card">
+          <view class="dynamic-meta">
+            <view class="avatars">
+              <view class="avatar avatar-a"></view>
+              <view class="avatar avatar-b"></view>
+            </view>
+            <text class="time-tag">{{item.timeLabel}}</text>
+          </view>
+          <image class="dynamic-photo" src="{{item.image}}" mode="widthFix" wx:if="{{item.image}}" />
+          <text class="dynamic-desc" wx:if="{{item.text}}">{{item.text}}</text>
+        </view>
+      </view>
+    </view>
+    <view class="timeline-empty" wx:else>
+      <text class="empty-tip">还没有共同动态，点击右下角「+」记一笔吧</text>
+    </view>
+  </view>
+
+  <!-- 悬浮 + 快速记一笔 -->
+  <view class="fab" bindtap="onAddDynamic">
+    <text class="fab-icon">+</text>
+  </view>
+</view>

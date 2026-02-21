@@ -1,0 +1,49 @@
+/**app.wxss - 全局样式与设计变量**/
+/* 奶油系设计变量 */
+page {
+  --color-bg: #FDF8F3;
+  --color-card: #FFFBF7;
+  --color-cream: #F5EDE4;
+  --color-pink: #E8B4B8;
+  --color-pink-light: #F5DDE0;
+  --color-wood: #C4B5A0;
+  --color-wood-dark: #8B7355;
+  --color-text: #5C5348;
+  --color-text-light: #9A8F82;
+  --radius-card: 24rpx;
+  --radius-btn: 999rpx;
+  --shadow-card: 0 8rpx 24rpx rgba(200, 180, 160, 0.12);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+}
+
+.container {
+  box-sizing: border-box;
+  min-height: 100vh;
+  padding: 24rpx;
+  padding-bottom: 120rpx;
+}
+
+/* 圆角卡片通用 */
+.card {
+  background: var(--color-card);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+}
+
+/* 主题皮肤：莫兰迪粉 */
+page.theme-pink,
+.theme-pink {
+  --color-pink: #D4A5A8;
+  --color-pink-light: #EDD5D7;
+}
+
+/* 主题皮肤：木质暖 */
+page.theme-wood,
+.theme-wood {
+  --color-wood: #A68B6B;
+  --color-wood-dark: #6B5344;
+  --color-pink: #C9A9A0;
+}
